@@ -23,5 +23,8 @@ TRIX uses 2 main profiles to run:
 The output for any generated scripts by the tool, all files will be saved in this folder, but it can be changed on the general.json
 <img src="https://user-images.githubusercontent.com/42441496/218740365-9014a437-9001-44f5-b3b0-beb08c0ede51.png" alt="drawing" width="500"/>
 
-
+## Tools / Applications
+1. IX Modernization (Initial Launch)
+2. IX NSB (Planning)
+3. IX MicroCell (Planning)
 
