@@ -19,7 +19,7 @@ Below is the mandatory input:
 
 --
 - If you have the LKF File, you can put the name on the LKF Input, but if you don't you can leave it blank. (for RbsSummary.xml file)
-- As this version (v.1.0.0) the sector is reading from the UMTS CIQ, so if the configuration is GSM Only we can put it manually until the next update can read the sector number from GSM CIQ
+- For the Sector, The tool will read the sector number from UMTS CIQ. If the UMTS CIQ is not available it will read from GSM CIQ
 - The dnPrefix is the combination of RNC and BSC, if you have another configuration, feel free to modify it directly
 <img src="https://user-images.githubusercontent.com/42441496/218746857-b5fc116a-5d61-4b2d-925f-628a28005bb9.png" alt="drawing" width="800"/>
 
