@@ -1,4 +1,4 @@
-## 2023/02/23 @v1.0.3
+## 2023/02/23 @v1.0.4
 - UI Adjustment
 - Fix Error when Version Check Server is down
 
