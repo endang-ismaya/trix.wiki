@@ -1,3 +1,7 @@
+## 2023/02/23 @v1.0.3
+- UI Adjustment
+- Fix Error when Version Check Server is down
+
 ## 2023/02/15 @v1.0.2
 - Add Checking Sector when GSM Only / CIQ UMTS is not provided through GSM CIQ
 - Add logic for RN_GRAN and RN_WRAN file  
