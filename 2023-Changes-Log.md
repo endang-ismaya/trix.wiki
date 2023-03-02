@@ -1,3 +1,16 @@
+## 2023/03/02 @v1.0.6
+### Before you start the v106 tool, you need to overwrite/update the "04_rn_gran.json" with the update file (right-click and save link as) [04_rn_gran.json](https://filedn.eu/lKDljpPY4mHBX5lCraEuI6m/trix/04_rn_gran.json) to the profile folder! to fix the SectorEquipment Number on RN_GRAN_SCRIPT
+![image](https://user-images.githubusercontent.com/42441496/222383564-620cb8ed-6d0c-4886-8b8e-63196b427b10.png)
+
+What's changed:
+- Fix Sector reading from UMTS CIQ
+- Add leading "0" for NodeBSectorCarrier::BeamDirection to 3 digit
+- Add notification if ABIS or IUB IP is not available (empty) in the PWO file and make a "RED" background color for the IP that is using "DUMMY IP/DATA"
+ 
+![image](https://user-images.githubusercontent.com/42441496/222385514-d32fe00e-b56c-408d-90fb-c84d0f7feb34.png)
+
+<img src="https://user-images.githubusercontent.com/42441496/222385565-0b0a6402-1ff5-4cf7-9168-d0b04eedcb11.png" alt="drawing" width="800"/>
+
 ## 2023/02/23 @v1.0.5
 - UI Adjustment
 - Fix Error when Version Check Server is down
