@@ -4,6 +4,10 @@
 - overwrite [sitebasic.json](https://filedn.eu/lKDljpPY4mHBX5lCraEuI6m/trix/sitebasic.json) on C:\irs\trix\ix_rogers_modernization_21.Q1
 - overwrite [nodeinfo.json](https://filedn.eu/lKDljpPY4mHBX5lCraEuI6m/trix/nodeinfo.json) on C:\irs\trix\ix_rogers_modernization_21.Q1
 
+![image](https://user-images.githubusercontent.com/42441496/223092229-4dff65da-1765-4cc5-b233-60ce1022e2a1.png)
+![image](https://user-images.githubusercontent.com/42441496/223092412-dffb35e8-bf99-4d95-8d81-0b51a338bfb0.png)
+
+
 What's changed
 - Using the table below for UMTS-GSM case  
 ![image](https://user-images.githubusercontent.com/42441496/223091178-b9b510c6-13ad-48a5-85df-0a45dfca338a.png)
