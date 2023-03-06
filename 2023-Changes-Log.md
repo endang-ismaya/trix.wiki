@@ -1,3 +1,19 @@
+## 2023/03/06 @v1.0.8
+### Pre-requisite for using v108
+- add [tnd_info.json](https://filedn.eu/lKDljpPY4mHBX5lCraEuI6m/trix/tnd_info.json) into C:\irs\trix\general
+- overwrite [sitebasic.json](https://filedn.eu/lKDljpPY4mHBX5lCraEuI6m/trix/sitebasic.json) on C:\irs\trix\ix_rogers_modernization_21.Q1
+- overwrite [nodeinfo.json](https://filedn.eu/lKDljpPY4mHBX5lCraEuI6m/trix/nodeinfo.json) on C:\irs\trix\ix_rogers_modernization_21.Q1
+
+What's changed
+- Using the table below for UMTS-GSM case  
+![image](https://user-images.githubusercontent.com/42441496/223091178-b9b510c6-13ad-48a5-85df-0a45dfca338a.png)
+
+- Add warning if there is no NTP IP in the PWO file, the IP is getting from C:\irs\trix\general\tnd_info.json
+![image](https://user-images.githubusercontent.com/42441496/223091631-d6a8f3a0-824c-484b-82ec-039359650ff3.png)
+
+
+
+
 ## 2023/03/02 @v1.0.6
 ### Before you start the v106 tool, you need to overwrite/update the "04_rn_gran.json" with the update file (right-click and save link as) [04_rn_gran.json](https://filedn.eu/lKDljpPY4mHBX5lCraEuI6m/trix/04_rn_gran.json) to the profile folder! to fix the SectorEquipment Number on RN_GRAN_SCRIPT
 ![image](https://user-images.githubusercontent.com/42441496/222383564-620cb8ed-6d0c-4886-8b8e-63196b427b10.png)
