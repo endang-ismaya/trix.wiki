@@ -1,3 +1,11 @@
+## 2023/03/10 @v1.0.9
+- Update Error Message for:
+  - RBS Name is empty
+  - Either 2G CIQ or 3G Ciq path is not valid
+  - HSPA filepath is not valid
+  - RNC Data in HSPA is Empty
+  - RBS Name is not found in HSPA File
+
 ## 2023/03/06 @v1.0.8
 ### Pre-requisite for using v108
 - add [tnd_info.json](https://filedn.eu/lKDljpPY4mHBX5lCraEuI6m/trix/tnd_info.json) into C:\irs\trix\general
