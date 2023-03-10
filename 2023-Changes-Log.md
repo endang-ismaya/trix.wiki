@@ -1,3 +1,7 @@
+## 2023/03/10 @v1.1.0
+- Fix Latitude for NB area which use "."
+- Fix RiPort error on TN and SiteEquipment Script
+
 ## 2023/03/10 @v1.0.9
 - Update Error Message for:
   - RBS Name is empty
