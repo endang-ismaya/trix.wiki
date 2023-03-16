@@ -13,7 +13,12 @@
 
 ## 03_TN Script
 On the 03_TN Scripts, the "syncRiPortCandidate" refers to the "BB-RiPort", It will read from the GSM first, then to the UMTS. If both GSM and UTMS have the Same Port for "BB-RiPort" the tool will remove the duplicates.  
-<img src="https://user-images.githubusercontent.com/42441496/225669750-d0b114b8-0487-4e7e-bc33-8ca157a74e3d.png" alt="drawing" width="800"/>
+![image](https://user-images.githubusercontent.com/42441496/225698832-dd5f462c-fcdf-4759-958f-d678612cdc60.png)
+
+## 04_RN_GRAN Script
+It only works for "GSM SECTOR ALLOCATION" and the "\<GsmSector\>" element is connected as per the below picture.
+![image](https://user-images.githubusercontent.com/42441496/225697684-4bbbf7bf-cb32-4a4f-8ecd-8d7f9b440caa.png)
+
 
 
 
