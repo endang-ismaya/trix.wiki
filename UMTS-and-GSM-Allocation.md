@@ -13,7 +13,7 @@
 
 
 
-## 03_TN
+## 03_TN Script
 On the 03_TN Scripts, the "syncRiPortCandidate" refers to the "BB-RiPort", It will read from the GSM first, then to the UMTS. If both GSM and UTMS have the Same Port for "BB-RiPort" the tool will remove the duplicates.  
 <img src="https://user-images.githubusercontent.com/42441496/225669750-d0b114b8-0487-4e7e-bc33-8ca157a74e3d.png" alt="drawing" width="800"/>
 
