@@ -33,3 +33,6 @@ Rilink connection to the script is as below
 And below is the connection to the SectorEquipment
 ![image](https://user-images.githubusercontent.com/42441496/225877369-8d6fb02b-8f2e-4dad-9701-8c4b9507d4f0.png)
 
+## rru_r.txt Script
+![image](https://user-images.githubusercontent.com/42441496/225884833-470a9cc7-715b-4ae6-b873-9aa5419f099e.png)
+
