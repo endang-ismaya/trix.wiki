@@ -19,5 +19,8 @@ It only works for "GSM SECTOR ALLOCATION" and the "\<GsmSector\>" element is con
 ![image](https://user-images.githubusercontent.com/42441496/225697684-4bbbf7bf-cb32-4a4f-8ecd-8d7f9b440caa.png)
 
 
+## SiteEquipment/RbsEquipment Script
+It will create the numbers of RRUs based on the number of "RRU-ID", The GSM will count first then the UMTS.
+![image](https://user-images.githubusercontent.com/42441496/225844220-a9b63266-470e-4500-8666-714183f9e1ec.png)
 
 
