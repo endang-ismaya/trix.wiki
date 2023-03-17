@@ -29,3 +29,7 @@ RfBranch is created based on "RF-Branches" GSM & UMTS
 
 Rilink connection to the script is as below
 ![image](https://user-images.githubusercontent.com/42441496/225864676-e165a477-c382-4be1-9b31-cad30efdab60.png)
+
+And below is the connection to the SectorEquipment
+![image](https://user-images.githubusercontent.com/42441496/225877369-8d6fb02b-8f2e-4dad-9701-8c4b9507d4f0.png)
+
