@@ -23,4 +23,7 @@ It only works for "GSM SECTOR ALLOCATION" and the "\<GsmSector\>" element is con
 It will create the numbers of RRUs based on the number of "RRU-ID", The GSM will count first then the UMTS.
 ![image](https://user-images.githubusercontent.com/42441496/225844220-a9b63266-470e-4500-8666-714183f9e1ec.png)
 
+AntennaUnitGroup will also be based on AUG-ID GSM & UMTS  
+RfBranch is created based on "RF-Branches" GSM & UMTS
+![image](https://user-images.githubusercontent.com/42441496/225857853-22c53b5f-a88f-4471-9e76-eaf3bb3c88a0.png)
 
