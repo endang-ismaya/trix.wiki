@@ -27,3 +27,5 @@ AntennaUnitGroup will also be based on AUG-ID GSM & UMTS
 RfBranch is created based on "RF-Branches" GSM & UMTS
 ![image](https://user-images.githubusercontent.com/42441496/225857853-22c53b5f-a88f-4471-9e76-eaf3bb3c88a0.png)
 
+Rilink connection to the script is as below
+![image](https://user-images.githubusercontent.com/42441496/225864676-e165a477-c382-4be1-9b31-cad30efdab60.png)
