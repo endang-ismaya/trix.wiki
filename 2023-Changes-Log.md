@@ -5,6 +5,7 @@
 
 
 ## 2023/03/13 @v1.1.3
+- Please be informed that you need to update the 04_rn_gran.json first for all profile
 - Add UMTS and GSM Allocation for Port Customization
 - Detail of UMTS/GSM Allocation: https://github.com/endang-ismaya/trix/wiki/UMTS-and-GSM-Allocation
 
