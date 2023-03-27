@@ -1,5 +1,15 @@
+## 2023/03/27 @v1.1.4
+- Add Logic for several case longitude and latitude cases (mix CIQ values)
+- Add logic for the "Comments" column in CIQ for Port A, B, C, and D only - found a case on UMTS1900 Indoor
+![image](https://user-images.githubusercontent.com/42441496/227881071-edbca527-8cd7-45e3-8d6f-8cf328036fd3.png)
+
+
+## 2023/03/13 @v1.1.3
+- Add UMTS and GSM Allocation for Port Customization
+- Detail of UMTS/GSM Allocation: https://github.com/endang-ismaya/trix/wiki/UMTS-and-GSM-Allocation
+
 ## 2023/03/10 @v1.1.0
-- Fix Latitude for NB area which use "."
+- Fix Latitude for NB area which uses "."
 - Fix RiPort error on TN and SiteEquipment Script
 
 ## 2023/03/10 @v1.0.9
