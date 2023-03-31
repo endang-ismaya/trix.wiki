@@ -1,3 +1,8 @@
+## 2023/03/31 @v1.1.5
+- Add AuPort Allocation on UMTS Allocation  
+![image](https://user-images.githubusercontent.com/42441496/229075724-daf316d2-d01c-4ed8-a6d9-92cc6029095c.png)
+
+
 ## 2023/03/27 @v1.1.4
 - Add Logic for several case longitude and latitude cases (mix CIQ values)
 - Add logic for the "Comments" column in CIQ for Port A, B, C, and D only - found a case on UMTS1900 Indoor
