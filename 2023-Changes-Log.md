@@ -1,3 +1,10 @@
+## 2023/04/05 @v1.1.6
+- Get RNC NAME (based on rbsId) from UMTS CIQ Sheet 'EUL'
+- If there is no information on sheet 'EUL', RNC, ENM, and DnPrefix will be 'UNDEFINED', and all text boxes will be in RED
+![image](https://user-images.githubusercontent.com/42441496/229990682-4db19020-3ab3-4ab4-8a2b-ffcf353052a7.png)
+
+
+
 ## 2023/03/31 @v1.1.5
 - Add AuPort Allocation on UMTS Allocation  
 ![image](https://user-images.githubusercontent.com/42441496/229075724-daf316d2-d01c-4ed8-a6d9-92cc6029095c.png)
