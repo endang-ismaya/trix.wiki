@@ -1,3 +1,8 @@
+## 2023/06/01 @v2.0.0
+- Start using TRIX_Template, remove CIQ and HSPA as input reference
+![image](https://github.com/endang-ismaya/trix/assets/42441496/68670d05-2107-482c-a1a8-1a8d8953389c)
+
+
 ## 2023/04/05 @v1.1.6
 - Get RNC NAME (based on rbsId) from UMTS CIQ Sheet 'EUL'
 - If there is no information on sheet 'EUL', RNC, ENM, and DnPrefix will be 'UNDEFINED', and all text boxes will be in RED
