@@ -1,3 +1,6 @@
+## 2023/06/05 @v2.0.4
+- Update geoDatum, the value now taken from TRIX_Template UMTS_DATA's sheet
+
 ## 2023/06/01 @v2.0.0
 - Start using TRIX_Template, remove CIQ and HSPA as input reference
 ![image](https://github.com/endang-ismaya/trix/assets/42441496/68670d05-2107-482c-a1a8-1a8d8953389c)
