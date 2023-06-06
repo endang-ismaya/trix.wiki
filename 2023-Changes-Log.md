@@ -1,3 +1,26 @@
+## 2023/06/06 @v2.0.5
+- Adding .zip files to the result folder  
+![image](https://github.com/endang-ismaya/trix/assets/42441496/c7ca2604-2015-4dae-82d7-077e19a75f48)
+
+- Update GSM1900/850 condition in the tool
+    - 03 TN Script
+        - maxHsRate
+            - 1900: 470  
+            - 850: 10000
+
+        - maxActivateThr
+            - 1900: 65535
+            - 850: 1
+
+    - 05 WRAN
+        - OperatingBand
+            - 850: 5
+            - 1900: 2
+
+        - powerSharingMaxTransmissionPower
+            - 850: 478
+            - 1900: 530
+
 ## 2023/06/05 @v2.0.4
 - Update geoDatum, the value now taken from TRIX_Template UMTS_DATA's sheet
 
