@@ -1,3 +1,13 @@
+## 2023/06/07 @v2.0.6
+- Fix NodePort not taken from HSPA_DATA column "Port Speed"
+- Fix configuredMaxTxPower not taken from GSM_DATA column "configuredMaxTxPower"
+- Remove ENM, arfcnMin, and arfcnMax Columns on GSM_DATA, below is the new GSM_DATA
+![image](https://github.com/endang-ismaya/trix/assets/42441496/859eaaf7-12ea-4442-9fd3-26a6ae05c140)
+- Remove the Speed (Mbps) column on HSPA_DATA  
+![image](https://github.com/endang-ismaya/trix/assets/42441496/6d8eecfb-bec6-44fc-aed1-ddbcc594935f)
+
+
+
 ## 2023/06/06 @v2.0.5
 - Adding .zip files to the result folder  
 ![image](https://github.com/endang-ismaya/trix/assets/42441496/c7ca2604-2015-4dae-82d7-077e19a75f48)
