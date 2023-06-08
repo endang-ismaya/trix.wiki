@@ -1,3 +1,26 @@
+## 2023/06/08 @v2.0.7
+- Remove "REGION" Selection
+- Remove TRIX_Template Column
+  - HSPA_DATA
+    - Location
+    - Node Type
+    - RNC Name
+    - BSC Name
+  - GSM_DATA
+    - band
+  - UMTS_DATA
+    - rbsid  
+
+> HSPA_DATA
+![image](https://github.com/endang-ismaya/trix/assets/42441496/f057928e-7a10-4428-bda7-07fbab890084)
+
+> GSM_DATA  
+![image](https://github.com/endang-ismaya/trix/assets/42441496/90b8ba71-b86d-48f3-8cd2-00b9cb24de3a)
+
+> UMTS_DATA  
+![image](https://github.com/endang-ismaya/trix/assets/42441496/6d9d7946-180e-43fd-b291-fd812fe14da2)
+
+
 ## 2023/06/07 @v2.0.6
 - Fix NodePort not taken from HSPA_DATA column "Port Speed"
 - Fix configuredMaxTxPower not taken from GSM_DATA column "configuredMaxTxPower"
