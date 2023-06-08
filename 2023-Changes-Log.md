@@ -1,3 +1,9 @@
+## 2023/06/08 @v2.0.8
+- Fix Error for GSM Only looking for RNC Name on HSPA_DATA
+- Red Highlight when RNC Name is Empty
+![image](https://github.com/endang-ismaya/trix/assets/42441496/907babc0-ac70-4ad9-8917-e37163ebd489)
+
+
 ## 2023/06/08 @v2.0.7
 - Remove "REGION" Selection
 - Remove TRIX_Template Column
