@@ -1,3 +1,8 @@
+## 2023/06/23 @v2.0.9
+- Add MicroCells Feature for TESTING
+![image](https://github.com/endang-ismaya/trix/assets/42441496/b87cfe4a-1da5-481c-8014-a87bf4dcef51)
+
+
 ## 2023/06/08 @v2.0.8
 - Fix Error for GSM Only looking for RNC Name on HSPA_DATA
 - Red Highlight when RNC Name is Empty
