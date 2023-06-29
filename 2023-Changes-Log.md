@@ -1,3 +1,10 @@
+## 2023/06/29 @v2.1.0 & 2.1.1
+- Microcells
+  - Add multiple RND CIQs Input Feature
+  - Error Features when eNBName in the template has no data in CIQ
+  - Add 2nd_Scripts/Script_Updated.mos
+  - 2nd_Scripts/Synchronization_RadioEquipmentClock.mos
+
 ## 2023/06/23 @v2.0.9
 - Add MicroCells Feature for TESTING
 ![image](https://github.com/endang-ismaya/trix/assets/42441496/b87cfe4a-1da5-481c-8014-a87bf4dcef51)
