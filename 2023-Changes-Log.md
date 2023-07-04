@@ -1,3 +1,7 @@
+## 2023/07/04 @v2.1.3
+- Microcells
+  - Fix Error Messages when eNodeB in the template is not available in the CIQ
+
 ## 2023/07/04 @v2.1.2
 - Microcells
   - Update the "Generate By" naming on Script_Updated.mos
