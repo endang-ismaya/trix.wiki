@@ -1,3 +1,7 @@
+## 2023/07/04 @v2.1.2
+- Microcells
+  - Update the "Generate By" naming on Script_Updated.mos
+
 ## 2023/06/29 @v2.1.0 & 2.1.1
 - Microcells
   - Add multiple RND CIQs Input Feature
