@@ -1,3 +1,9 @@
+## 2023/07/05 @v2.1.4
+- Microcells
+  - Remove Tag "Testing Purposed"
+  - Add MC_MME_Manual_Def_Gonderme.mos
+  - Combine Template with "Modernization Tool"
+
 ## 2023/07/04 @v2.1.3
 - Microcells
   - Fix Error Messages when eNodeB in the template is not available in the CIQ
