@@ -1,3 +1,7 @@
+## 2023/07/07 @v2.1.7
+- Microcells
+  - Update MC_MME_Manual_Def_Gonderme.mos with logic and use template
+
 ## 2023/07/05 @v2.1.4
 - Microcells
   - Remove Tag "Testing Purposed"
