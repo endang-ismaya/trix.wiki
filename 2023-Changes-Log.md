@@ -1,3 +1,6 @@
+## 2023/07/19 @v2.1.8
+- New Tool: CellDef BULK added for TESTING
+
 ## 2023/07/07 @v2.1.7
 - Microcells
   - Update MC_MME_Manual_Def_Gonderme.mos with logic and use template
