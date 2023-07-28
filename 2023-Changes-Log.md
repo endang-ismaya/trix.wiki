@@ -1,3 +1,9 @@
+## 2023/07/28 @v2.2.1
+- Remove Testing for CellDef
+- Fix calculation for latitude and longitude
+- Fix getting URA/ UMTS URA header
+- Fix getting IUB name from rbsId/Sitename
+
 ## 2023/07/20 @v2.1.9
 - New Tool: CellDef Single added for TESTING
 
