@@ -1,3 +1,6 @@
+## 2023/09/27 @v2.2.2
+- Update EUtranCellFDD::rachRootSequence suffix
+
 ## 2023/07/28 @v2.2.1
 - Remove Testing for CellDef
 - Fix calculation for latitude and longitude
