@@ -1,5 +1,30 @@
+## 2023/10/10 @v2.2.2
+- Json Update
+New SW approved on modernization sites:
+
+On "ix_QC_850_21.Q1" profile UPDATED.
+
+sitebasic.json:
+Beginning of administrativeState deleted. With new mdoernization SW (RadioNode CXP9024418/15 R74F19 23.Q2) this part of the script does not run in BBU.
+On project folder sitebasic beginning of administrativeState is deleted.
+
+03_tn.json:
+NGS "administrativeState" setted as LOCKED. BBU is not enabled on lab without NGS "administrativeState" being locked.
+
+nodeinfo.json:
+With new SW (ENM1/2/3) "upgradePackageName" updated as "RadioNode CXP9024418/15 R74F19 23.Q2"
+
+node_identifier.json:
+    "node_identifier" updated taken from ENMs
+        "ENM1": "3897-061-849" - UPDATED
+        "ENM2": "3897-061-849" - UPDATED
+        "ENM3": "3897-061-849" - UPDATED
+        "NETCO": "21.Q3-R32A14" - NO INFORMATION with new SW
+        "TEAMNET": "21.Q4-R38A30" - NO INFORMATION with new SW
+
 ## 2023/09/27 @v2.2.2
 - Update EUtranCellFDD::rachRootSequence suffix
+
 
 ## 2023/07/28 @v2.2.1
 - Remove Testing for CellDef
